@@ -2,7 +2,7 @@
 
 Hi! Welcome To my Python practice repository. 
 
-This repo is basically my Digital Notebook where I will upload all the Jupyter Notebooks, assignments, and coding exercises I complete while taking Python courses on Coursera. It's a collection of my learning journey and a way for me to keep track of my progress.
+This repo is basically my Digital Notebook where I will upload all the Jupyter Notebooks, assignments, and coding exercises I Complete while taking Python courses on Coursera. It's a collection of my learning journey and a way for me to keep track of my progress.
 
 ##  What's inside?
 Here you'll find my Practice Files covering various topics, including:

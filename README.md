@@ -1,6 +1,6 @@
 # Python Practice  Files 
 
-Hi! Welcome To my Python practice repository. 
+Hi! Welcome To my Python Practice repository. 
 
 This repo is basically my Digital Notebook where I will upload all the Jupyter Notebooks, assignments, and coding exercises I Complete while taking Python courses on Coursera. It's a collection of my learning journey and a way for me to keep track of my progress.
 
